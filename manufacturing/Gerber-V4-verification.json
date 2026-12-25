@@ -1,0 +1,150 @@
+{
+  "source": "D:\\QMDownload\\嘉立创\\嘉立创EDA专业版\\工程路径\\硬件学习--漳州利利普\\W2_AIRDAPLINK\\PCB修订V4_射频布局复核\\AirDAP-V4-Gerber.zip",
+  "layers": {
+    "Gerber_TopLayer.GTL": {
+      "objects": 647,
+      "bbox_mm": [
+        [
+          0.7639299999999999,
+          -22.276
+        ],
+        [
+          54.056,
+          -1.694
+        ]
+      ],
+      "sha256": "ba07a70965efb3e885a23fe23dea278e3e8a8b021ff0f57c13a92c1d08789d92"
+    },
+    "Gerber_BottomLayer.GBL": {
+      "objects": 480,
+      "bbox_mm": [
+        [
+          0.4064,
+          -23.61946
+        ],
+        [
+          54.102,
+          -5.6388
+        ]
+      ],
+      "sha256": "0b808b370b353d17d73bd3af5838ad2473a701b3836823c81e4d6017b682c323"
+    },
+    "Gerber_TopSilkscreenLayer.GTO": {
+      "objects": 1612,
+      "bbox_mm": [
+        [
+          -1.09306,
+          -23.477220000000003
+        ],
+        [
+          53.11902,
+          -1.267
+        ]
+      ],
+      "sha256": "d26f0eda8f7a4927531f9f1f5af6428ebf64136e328933f09bceca71ce7ab68e"
+    },
+    "Gerber_BottomSilkscreenLayer.GBO": {
+      "objects": 777,
+      "bbox_mm": [
+        [
+          4.36118,
+          -23.6728
+        ],
+        [
+          50.75809,
+          -0.4064
+        ]
+      ],
+      "sha256": "b59dff7732f5088007fe2c94bbce8bbc5e5878b4c358abe89d6c555c8ceb723c"
+    },
+    "Gerber_TopSolderMaskLayer.GTS": {
+      "objects": 173,
+      "bbox_mm": [
+        [
+          0.7139199999999999,
+          -21.9788
+        ],
+        [
+          54.105999999999995,
+          -1.6432
+        ]
+      ],
+      "sha256": "6adc8b3ae4906e35356cc86bb04693a07072486042571d859f29530d968b92fa"
+    },
+    "Gerber_BottomSolderMaskLayer.GBS": {
+      "objects": 16,
+      "bbox_mm": [
+        [
+          0.7139199999999999,
+          -21.9058
+        ],
+        [
+          54.105999999999995,
+          -6.312
+        ]
+      ],
+      "sha256": "364603ad6beb2cd4a5c2a0789768923720c8be7f4196fd855c540e47c3bdd250"
+    },
+    "Gerber_BoardOutlineLayer.GKO": {
+      "objects": 8,
+      "bbox_mm": [
+        [
+          -0.127,
+          -24.003
+        ],
+        [
+          54.731554742636185,
+          0.08111000000000002
+        ]
+      ],
+      "sha256": "fe33f81154601516c59d246a91bd31faec876335701cf72a6e9db4d87a66770c"
+    },
+    "Drill_PTH_Through.DRL": {
+      "objects": 77,
+      "bbox_mm": [
+        [
+          0.96393,
+          -22.1235
+        ],
+        [
+          50.4444,
+          -5.7912
+        ]
+      ],
+      "sha256": "9feb52eb9f84c968ab0989378c985523b819881ca6c4d31afd827cddae93374c"
+    },
+    "Drill_NPTH_Through.DRL": {
+      "objects": 2,
+      "bbox_mm": [
+        [
+          5.0191349999999995,
+          -15.025984999999999
+        ],
+        [
+          5.669125,
+          -8.586065000000001
+        ]
+      ],
+      "sha256": "62c27466fa0b74ef54d463885a700f22e7d280855576942998bb54ebf84d2331"
+    }
+  },
+  "warnings": [
+    "<unknown>:11 \"G90\": G90 header statement found after end of header",
+    "<unknown>:17 \"G90\": G90 header statement found after end of header"
+  ],
+  "outline_centerline_span_mm": [
+    54.60454,
+    23.830080000000002
+  ],
+  "closed_outline": true,
+  "plated_drill_objects": 77,
+  "nonplated_drill_objects": 2,
+  "plated_drill_types": {
+    "Flash": 73,
+    "Line": 4
+  },
+  "upload_zip": "D:\\QMDownload\\嘉立创\\嘉立创EDA专业版\\工程路径\\硬件学习--漳州利利普\\W2_AIRDAPLINK\\PCB修订V4_射频布局复核\\AirDAP-V4-PCB-20261219.zip",
+  "upload_sha256": "3a8cf059fe72e712dae1fa4106ab186ab02cd2badd3dbc00e4e026fbe931248d",
+  "artwork_modified": false,
+  "excluded": "Paste/stencil, document, drill drawing, duplicate via-only drill, test and help files"
+}
